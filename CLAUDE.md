@@ -3,7 +3,7 @@
 ## Project Overview
 - **Name**: google-photo-text
 - **Type**: Node.js application
-- **Purpose**: Extracting text from Google Photos
+- **Purpose**: Inserting text to Google Photos
 - **Repository**: https://github.com/klaushofrichter/google-photo-text
 
 ## Repository Configuration
